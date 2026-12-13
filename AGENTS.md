@@ -34,7 +34,7 @@ use the editor.
 - Keep the target TanStack/runtime configuration and generated Cloud middleware; source framework configuration must not overwrite the managed runtime.
 - Keep public catalog proxies read-only and allow-listed, with provider credentials accessed only during server execution; this preserves public browsing without exposing private keys.
 - Keep homepage collection covers in the shared shelf data and renderer, linking tertiary to its existing collection; this preserves identical shelf interactions without duplicating catalogs.
-- Render compact four-book and wide eight-book shelves from the same ordered catalog, switching with CSS at 600px; width and height budgets keep every class visible without separate twin bookcases.
+- Render compact four-book and balanced wide shelves of up to six books from the same ordered catalog, switching with CSS at 600px; consistent cover sizes and width/height budgets keep every class visible in one bookcase.
 
 - Keep document recency in the shared document-order helper and tag newly merged catalog additions with a relative library batch; older catalogs lack individual upload dates, so never infer dates from titles or provider URLs.
 - Store document sort selection in URL search state and preserve it through search/detail navigation; this keeps chronological order consistent on refresh and return.

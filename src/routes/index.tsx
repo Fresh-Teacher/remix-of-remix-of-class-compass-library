@@ -91,9 +91,9 @@ function Index() {
     <div className="container">
       <p className="homepage-instruction">Choose one class from the shelf to continue.</p>
       <div className="page-wrapper" inert={!doorOpen} suppressHydrationWarning>
-        {[homepageShelves, homepageShelves.reduce<typeof homepageShelves>((rows, shelf, index) => {
-          if (index % 2 === 0) rows.push([...shelf]);
-          else rows[rows.length - 1]?.push(...shelf);
+        {[homepageShelves, homepageShelves.flat().reduce<typeof homepageShelves>((rows, book, index) => {
+          if (index % 6 === 0) rows.push([book]);
+          else rows[rows.length - 1]?.push(book);
           return rows;
         }, [])].map((shelves, layoutIndex) => <div className={`shelf-layout ${layoutIndex === 0 ? 'shelf-layout-compact' : 'shelf-layout-wide'}`} key={layoutIndex}>
         {shelves.map((shelf, shelfIndex) => <span className="shelf-row" key={shelfIndex}>

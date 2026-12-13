@@ -14,5 +14,5 @@
 - [x] Run ordering tests and verify the sort menu in the running app.
 
 # Homepage shelf layout
-- [x] Replace width-only expansion with eight classes per shelf on wider screens and four on phones.
-- [x] Verify all classes and planks fit above bottom navigation on eight phone, intermediate, tablet and laptop sizes; confirm Baby Class navigation.
+- [x] Balance wider-screen shelves into six, six, and five classes; retain four per shelf on phones.
+- [x] Verify balanced rows, equal cover sizes, all classes above bottom navigation, and Baby Class navigation across eight phone, intermediate, tablet and laptop sizes.

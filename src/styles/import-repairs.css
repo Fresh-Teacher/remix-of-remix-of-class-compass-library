@@ -57,7 +57,7 @@ a.africaVotesChat { z-index: 2002; }
 @media (max-width: 540px) {
   .library-homepage .homepage-instruction { margin-block: 3px 6px; font-size: 17px; }
 }
-/* One continuous bookcase: five compact shelves, or three eight-book shelves. */
+/* One continuous bookcase: five compact shelves, or balanced six-six-five shelves. */
 .library-homepage .shelf-layout { display: flex; flex-direction: column; gap: 8px; }
 .library-homepage .shelf-layout-wide { display: none; }
 .library-homepage .bookshelf { width: min(94%, 560px, calc((100svh - var(--library-appbar-height) - 160px) * .60)); margin-inline: auto; flex: none; }
@@ -81,8 +81,8 @@ a.africaVotesChat { z-index: 2002; }
   .library-homepage .container { padding-inline: 24px; }
   .library-homepage .shelf-layout-compact { display: none; }
   .library-homepage .shelf-layout-wide { display: flex; }
-  .library-homepage .bookshelf { width: min(100%, 1400px, calc((100svh - var(--library-appbar-height) - 160px) * 1.9)); }
-  .library-homepage .bookshelf .thumb { width: 11% !important; }
+  .library-homepage .bookshelf { width: min(100%, 1400px, calc((100svh - var(--library-appbar-height) - 160px) * 1.4)); }
+  .library-homepage .bookshelf .thumb { width: 15% !important; }
   .library-homepage .homepage-instruction { margin-block: 8px 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
