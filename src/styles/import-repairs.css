@@ -58,9 +58,9 @@ a.africaVotesChat { z-index: 2002; }
   .library-homepage .homepage-instruction { margin-block: 3px 6px; font-size: 17px; }
 }
 /* Size by available width: compact phones, generous tablets, full desktop shelves. */
-.library-homepage .bookshelf { width: 100%; max-width: 440px; margin-inline: auto; flex: none; }
+.library-homepage .bookshelf { width: min(94%, 560px); margin-inline: auto; flex: none; }
 .library-homepage .covers { max-width: none; display: flex; justify-content: center; align-items: flex-end; gap: 1%; }
-.library-homepage .bookshelf .thumb { width: 21% !important; max-width: 220px; margin: 0; flex: none; }
+.library-homepage .bookshelf .thumb { width: 21% !important; max-width: 230px; margin: 0; flex: none; }
 .library-homepage .shelf-row { display: contents; }
 .library-homepage { --book-lift-shadow: 0 6px 10px var(--updates-shadow); }
 .library-homepage .covers a { display: block; aspect-ratio: 1654 / 2339; transition: transform 180ms ease, box-shadow 180ms ease; }
@@ -75,14 +75,14 @@ a.africaVotesChat { z-index: 2002; }
   /* Keep the last book clear of the floating WhatsApp icon on phones. */
   .library-homepage .bookshelf { margin-left: 0; }
 }
-@media (min-width: 640px) {
+@media (min-width: 600px) {
   .library-homepage .container { padding-inline: 24px; }
-  .library-homepage .bookshelf { max-width: 750px; }
+  .library-homepage .bookshelf { width: 100%; max-width: 820px; }
   .library-homepage .page-wrapper { gap: 20px; padding-bottom: 32px; }
   .library-homepage .homepage-instruction { margin-block: 12px 16px; }
 }
 @media (min-width: 1024px) {
-  .library-homepage .bookshelf { max-width: 1050px; }
+  .library-homepage .bookshelf { max-width: 1100px; }
   .library-homepage .page-wrapper { gap: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -15,4 +15,5 @@
 
 # Homepage shelf layout
 - [x] Scale the existing bookcase by screen width while preserving covers and class links.
-- [ ] Verify phone, tablet, desktop and short-window layouts in the running app.
+- [x] Widen intermediate screens with fluid compact sizing and generous tablet and desktop caps.
+- [x] Verify phone, intermediate, tablet, desktop and short-window layouts in the running app; confirm class links and vertical scrolling remain intact.
