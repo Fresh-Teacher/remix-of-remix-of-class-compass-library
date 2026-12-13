@@ -14,6 +14,5 @@
 - [x] Run ordering tests and verify the sort menu in the running app.
 
 # Homepage shelf layout
-- [x] Scale the existing bookcase by screen width while preserving covers and class links.
-- [x] Widen intermediate screens with fluid compact sizing and generous tablet and desktop caps.
-- [x] Verify phone, intermediate, tablet, desktop and short-window layouts in the running app; confirm class links and vertical scrolling remain intact.
+- [x] Replace width-only expansion with eight classes per shelf on wider screens and four on phones.
+- [x] Verify all classes and planks fit above bottom navigation on eight phone, intermediate, tablet and laptop sizes; confirm Baby Class navigation.

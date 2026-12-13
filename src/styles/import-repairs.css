@@ -45,9 +45,9 @@ a.africaVotesChat { z-index: 2002; }
 .container .shelf-img { width: 750px; }
 /* Curtains are 120% tall and absolutely positioned; clip them to the homepage so they cannot stretch the page past the footer. */
 .library-homepage { position: relative; overflow: hidden; overflow: clip; }
-.library-homepage .page-wrapper { min-height: 0; flex: 1; justify-content: flex-start; gap: 12px; padding-bottom: 24px; }
+.library-homepage .page-wrapper { min-height: 0; flex: 1; justify-content: flex-start; padding-bottom: 12px; }
 .library-homepage .page-wrapper > span > br { display: none; }
-/* Let the bookcase scroll vertically rather than shrinking to the window height. */
+/* Budget for the app bar and instruction so every class is visible on entry. */
 .library-homepage .container { width: 100%; max-width: none; padding-inline: 12px; min-height: calc(100svh - var(--library-appbar-height)); display: flex; flex-direction: column; }
 .library-homepage .homepage-instruction {
   box-sizing: border-box; flex: none; align-self: center; width: 100%; max-width: 100%; margin: 6px auto 8px; padding: 0 12px;
@@ -57,8 +57,10 @@ a.africaVotesChat { z-index: 2002; }
 @media (max-width: 540px) {
   .library-homepage .homepage-instruction { margin-block: 3px 6px; font-size: 17px; }
 }
-/* Size by available width: compact phones, generous tablets, full desktop shelves. */
-.library-homepage .bookshelf { width: min(94%, 560px); margin-inline: auto; flex: none; }
+/* One continuous bookcase: five compact shelves, or three eight-book shelves. */
+.library-homepage .shelf-layout { display: flex; flex-direction: column; gap: 8px; }
+.library-homepage .shelf-layout-wide { display: none; }
+.library-homepage .bookshelf { width: min(94%, 560px, calc((100svh - var(--library-appbar-height) - 160px) * .60)); margin-inline: auto; flex: none; }
 .library-homepage .covers { max-width: none; display: flex; justify-content: center; align-items: flex-end; gap: 1%; }
 .library-homepage .bookshelf .thumb { width: 21% !important; max-width: 230px; margin: 0; flex: none; }
 .library-homepage .shelf-row { display: contents; }
@@ -70,20 +72,18 @@ a.africaVotesChat { z-index: 2002; }
   .library-homepage .covers a:hover { transform: translateY(-4px) scale(1.02); box-shadow: var(--book-lift-shadow); }
 }
 .library-homepage .covers a:active { transform: scale(.98); filter: none; }
-.library-homepage .shelf-img { display: block; width: 100%; aspect-ratio: 1000 / 96; margin-top: -8px; }
+.library-homepage .shelf-img { display: block; width: 100%; height: 16px; margin-top: -2px; }
 @media (max-width: 430px) {
   /* Keep the last book clear of the floating WhatsApp icon on phones. */
   .library-homepage .bookshelf { margin-left: 0; }
 }
 @media (min-width: 600px) {
   .library-homepage .container { padding-inline: 24px; }
-  .library-homepage .bookshelf { width: 100%; max-width: 820px; }
-  .library-homepage .page-wrapper { gap: 20px; padding-bottom: 32px; }
-  .library-homepage .homepage-instruction { margin-block: 12px 16px; }
-}
-@media (min-width: 1024px) {
-  .library-homepage .bookshelf { max-width: 1100px; }
-  .library-homepage .page-wrapper { gap: 24px; }
+  .library-homepage .shelf-layout-compact { display: none; }
+  .library-homepage .shelf-layout-wide { display: flex; }
+  .library-homepage .bookshelf { width: min(100%, 1400px, calc((100svh - var(--library-appbar-height) - 160px) * 1.9)); }
+  .library-homepage .bookshelf .thumb { width: 11% !important; }
+  .library-homepage .homepage-instruction { margin-block: 8px 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .library-homepage .leftcurtain, .library-homepage .rightcurtain, .library-homepage .rope, .library-homepage .covers a { transition: none; }
