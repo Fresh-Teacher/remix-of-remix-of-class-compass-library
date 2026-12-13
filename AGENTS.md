@@ -38,3 +38,6 @@ use the editor.
 
 - Keep document recency in the shared document-order helper and tag newly merged catalog additions with a relative library batch; older catalogs lack individual upload dates, so never infer dates from titles or provider URLs.
 - Store document sort selection in URL search state and preserve it through search/detail navigation; this keeps chronological order consistent on refresh and return.
+
+- Share top-bar presentation through WoodenTopBar slots while each section owns its menu, search and theme state; this prevents cross-catalog interactions and preserves independent preferences.
+- Initialize the library menu closed and close it on navigation or viewport-mode changes; opening must be a deliberate menu-button action.

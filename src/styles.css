@@ -281,6 +281,15 @@
   color: var(--updates-ink); filter: drop-shadow(var(--updates-plank-shadow));
 }
 .library-appbar::after { display: none; }
+/* Section-owned controls share the same plank, without inheriting catalog styling. */
+.wooden-top-bar .library-brand { color: var(--updates-ink); }
+.wooden-top-bar .library-icon-control { width: 44px; height: 44px; padding: 0; color: var(--updates-ink); background-color: transparent; flex-shrink: 0; }
+.wooden-top-bar-fixed { position: fixed; inset: 0 0 auto; }
+.wooden-radio-search { position: static; margin: 0; }
+.wooden-radio-search.is-open { position: absolute; top: calc(100% + 8px); right: 12px; width: min(440px, calc(100vw - 24px)); padding: 8px; border: 1px solid var(--border); border-radius: 12px; background: var(--background); box-shadow: 0 4px 16px var(--updates-shadow); color: var(--foreground); }
+.wooden-top-bar .wooden-radio-search .search-form { width: auto; flex: 1; min-width: 0; }
+.wooden-top-bar .wooden-radio-search > .search-toggle { width: 44px; height: 44px; }
+
 .library-icon-control {
   position: relative; display: inline-flex; align-items: center; justify-content: center;
   width: 2.75em; height: 2.75em; border-radius: 9999px; color: inherit; background: transparent; border: 0; cursor: pointer;

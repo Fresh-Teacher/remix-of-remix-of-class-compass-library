@@ -16,3 +16,8 @@
 # Homepage shelf layout
 - [x] Balance wider-screen shelves into six, six, and five classes; retain four per shelf on phones.
 - [x] Verify balanced rows, equal cover sizes, all classes above bottom navigation, and Baby Class navigation across eight phone, intermediate, tablet and laptop sizes.
+
+# Shared wooden navigation
+- [ ] Keep the library menu closed on arrival and open it only on request.
+- [ ] Share wooden top-bar presentation across Library, Fresh Radio and Fresh TV without changing their search or theme behavior.
+- [ ] Test menu interactions and verify section-specific searches and themes on desktop and phone.
